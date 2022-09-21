@@ -7,8 +7,9 @@
 ### 🚩🇨🇳🏹红旗中科 RedFlag Linux (🍥Debian 11)
 
 ![红旗礼逆袭](https://user-images.githubusercontent.com/7227582/187244786-aeaf938f-2f26-4711-84ca-123f3c2d5de8.gif)
-https://github.com/scibrokes/r-world/issues/1
-https://github.com/scibrokes/owner/issues/4
+
+- https://github.com/scibrokes/r-world/issues/1
+- https://github.com/scibrokes/owner/issues/4
 
 <iframe src="//player.bilibili.com/player.html?aid=938367824&bvid=BV1pT4y1a7Zt&cid=581199416&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"> </iframe>
 
