@@ -10,6 +10,7 @@
 
 - https://github.com/scibrokes/r-world/issues/1
 - https://github.com/scibrokes/owner/issues/4
+- https://github.com/scibrokes/setup-centOS7-DO
 
 <iframe src="//player.bilibili.com/player.html?aid=938367824&bvid=BV1pT4y1a7Zt&cid=581199416&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"> </iframe>
 
